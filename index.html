@@ -1,0 +1,425 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>balotario</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #f4f4f9;
+            color: #333;
+            max-width: 500px;
+            margin: 40px auto;
+            padding: 20px;
+            border-radius: 8px;
+            background: white;
+            box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+        }
+
+        #buscador {
+            width: 100%;
+            padding: 12px;
+            margin-bottom: 20px;
+            border: 1px solid #ccc;
+            border-radius: 4px;
+            font-size: 16px;
+            box-sizing: border-box;
+        }
+
+        #lista {
+            list-style-type: none;
+            padding: 0;
+            margin: 0;
+        }
+
+        #lista li {
+            padding: 12px;
+            border-bottom: 1px solid #eee;
+            transition: background-color 0.2s;
+        }
+
+        #lista li:hover {
+            background-color: #f9f9f9;
+        }
+
+        #lista li:last-child {
+            border-bottom: none;
+        }
+
+        .oculto {
+            display: none;
+        }
+
+        mark {
+            background-color: #ffd700;
+            color: #000;
+            font-weight: bold;
+            padding: 0 2px;
+            border-radius: 3px;
+        }
+    </style>
+</head>
+<body>
+
+    <h2>BALOTARIO</h2>
+    <input type="text" id="buscador" placeholder="CHICHONAS...">
+
+    <ul id="lista">
+        <li>Pregunta 1
+            En una red LAN empresarial, el administrador detecta que varios usuarios conectan dispositivos no autorizados a los puertos de red del switch. Esto representa un riesgo porque un atacante podría obtener acceso físico a la red interna y capturar tráfico sensible.
+            La empresa decide implementar mecanismos de control para restringir qué dispositivos pueden conectarse físicamente a la infraestructura cableada. El objetivo es evitar accesos no autorizados desde la capa de acceso.
+            ¿Cuál de las siguientes tecnologías permite limitar qué dispositivos pueden conectarse a un puerto específico de un switch?
+            B) Port Security 
+            </li>
+        <li>Pregunta 2
+            La seguridad de punto terminal busca proteger dispositivos como laptops, servidores y estaciones de trabajo frente a amenazas internas y externas. Los endpoints representan uno de los objetivos principales de malware y ataques de ransomware.
+            En una organización, varios equipos comenzaron a ejecutar procesos sospechosos después de descargar archivos desde correos electrónicos fraudulentos. El área de TI busca una solución que detecte y bloquee software malicioso.
+            ¿Qué mecanismo de seguridad es el más apropiado para proteger los endpoints contra malware?
+            A) Antivirus 
+            </li>
+        <li>Pregunta 3
+            En las redes LAN modernas, la segmentación lógica permite reducir dominios de broadcast y mejorar seguridad. Una mala segmentación puede facilitar el movimiento lateral de atacantes dentro de la organización.
+            El administrador desea aislar el tráfico del área financiera del resto de departamentos usando switches administrables. La solución debe separar el tráfico sin necesidad de usar infraestructura física independiente.
+            ¿Qué tecnología cumple este objetivo?
+            A) VLAN 
+            </li>
+        <li>Pregunta 4
+            Los ataques de capa 2 afectan directamente el funcionamiento de switches y protocolos Ethernet. Uno de los ataques más comunes consiste en inundar la tabla MAC del switch para degradar su comportamiento.
+            Cuando esto ocurre, el switch comienza a comportarse como un hub, reenviando tráfico a múltiples puertos y permitiendo sniffing de información.
+            ¿Cómo se denomina este ataque?
+            B) MAC Flooding 
+            </li>
+        <li>Pregunta 5
+            Las redes inalámbricas permiten movilidad y flexibilidad en entornos empresariales y domésticos. Sin embargo, las comunicaciones inalámbricas son más vulnerables porque utilizan el aire como medio de transmisión.
+            Un administrador necesita implementar un estándar de seguridad robusto para cifrar comunicaciones Wi Fi empresariales y proteger credenciales de acceso.
+            ¿Cuál es actualmente el estándar más seguro utilizado en redes Wi Fi modernas?
+            D) WPA3 
+            </li>
+        <li>Pregunta 6
+            El control de acceso es un principio fundamental de seguridad informática. Su objetivo es garantizar que únicamente usuarios autorizados puedan acceder a recursos específicos.
+            Una empresa implementa autenticación basada en usuario, contraseña y código temporal enviado al teléfono móvil.
+            ¿Qué mecanismo de seguridad está utilizando la empresa?
+            C) Autenticación multifactor 
+             </li>
+        <li>Pregunta 7
+            En una red inalámbrica corporativa, los usuarios invitados deben conectarse a Internet sin tener acceso a los recursos internos de la empresa. El administrador busca aislar completamente el tráfico de visitantes.
+            Para ello, se implementa una red independiente destinada únicamente a invitados.
+            ¿Cómo se denomina este tipo de red?
+            A) WLAN Guest 
+             </li>
+        <li> Pregunta 8
+            Las amenazas de seguridad de capa 2 pueden explotar protocolos fundamentales de Ethernet. Un atacante puede enviar respuestas ARP falsas para interceptar tráfico entre dispositivos.
+            Esto permite realizar ataques Man in the Middle y capturar información sensible dentro de la LAN.
+            ¿Qué ataque describe esta situación?
+            C) ARP Spoofing 
+            </li>
+        <li> Pregunta 9
+            La seguridad física también forma parte de la protección de redes LAN. Si un atacante obtiene acceso físico a un switch, podría conectar dispositivos maliciosos o alterar configuraciones.
+            Una organización desea proteger el cuarto de telecomunicaciones mediante controles físicos.
+            ¿Cuál de las siguientes medidas es la más adecuada?
+            B) Cerraduras biométricas 
+            </li>
+        <li> Pregunta 10
+            Las redes PAN son utilizadas para comunicaciones de corto alcance entre dispositivos personales. Estas redes permiten conectar periféricos y dispositivos móviles.
+            Un usuario conecta audífonos inalámbricos a su smartphone mediante Bluetooth.
+            ¿Qué tipo de red inalámbrica se está utilizando?
+            C) PAN 
+            </li>
+        <li> Pregunta 11
+            Una empresa implementa listas de control de acceso (ACL) para restringir tráfico entre segmentos de red. Estas reglas permiten autorizar o denegar paquetes según criterios específicos.
+            El administrador desea bloquear acceso desde una subred hacia un servidor crítico.
+            ¿Qué mecanismo debe configurar?
+            A) ACL 
+            </li>
+        <li> Pregunta 12
+            Los firewalls personales son herramientas importantes de seguridad de punto terminal. Permiten controlar conexiones entrantes y salientes en cada dispositivo.
+            Una laptop corporativa detecta intentos de conexión desde una dirección IP desconocida y bloquea automáticamente el tráfico.
+            ¿Qué componente realizó esta acción?
+            C) Firewall local 
+            </li>
+        <li> Pregunta 13
+            El estándar WEP fue utilizado originalmente para proteger redes Wi Fi. Sin embargo, actualmente se considera inseguro debido a vulnerabilidades criptográficas.
+            Un auditor de seguridad recomienda eliminar inmediatamente redes configuradas con WEP.
+            ¿Cuál es la principal razón?
+            B) Es vulnerable y puede romperse fácilmente
+            </li>
+        <li> Pregunta 14
+            Las VPN permiten establecer conexiones seguras sobre redes públicas como Internet. El tráfico viaja cifrado para evitar espionaje o manipulación.
+            Un empleado trabaja remotamente y necesita acceder de forma segura a los servidores internos de la empresa.
+            ¿Qué tecnología debe utilizar?
+            B) VPN 
+            </li>
+        <li> Pregunta 15
+            El protocolo 802.1X permite autenticación basada en puertos dentro de redes LAN empresariales. Esto evita que dispositivos no autorizados accedan a la infraestructura.
+            La empresa quiere validar credenciales antes de habilitar acceso de red en cada puerto del switch.
+            ¿Qué protocolo debe implementar?
+            C) 802.1X 
+            </li>
+        <li>Pregunta 16
+            Las redes WLAN utilizan puntos de acceso para conectar dispositivos inalámbricos. Estos dispositivos actúan como intermediarios entre clientes Wi Fi y la red cableada.
+            En una oficina, todos los empleados se conectan mediante laptops a un dispositivo central inalámbrico.
+            ¿Qué dispositivo cumple esta función?
+            C) Access Point 
+             </li>
+        <li> Pregunta 17
+            Un administrador detecta que un atacante logró acceder a un puerto trunk y enviar tráfico etiquetado para múltiples VLANs. Esto permitió acceso no autorizado a otras redes internas.
+            La amenaza aprovecha configuraciones incorrectas de trunking entre switches.
+            ¿Cómo se denomina este ataque?
+            A) VLAN Hopping 
+            </li>
+        <li> Pregunta 18
+            La autenticación biométrica es utilizada como mecanismo avanzado de control de acceso. Este método utiliza características físicas únicas de los usuarios.
+            Una empresa implementa lectores de huella digital para acceder a equipos críticos.
+            ¿Qué tipo de autenticación representa?
+            C) Biométrica 
+            </li>
+        <li> Pregunta 19
+            Los ataques de ingeniería social buscan manipular psicológicamente a los usuarios para obtener acceso a sistemas o información confidencial.
+            Un atacante envía correos falsos solicitando credenciales corporativas.
+            ¿Cómo se denomina esta técnica?
+            C) Phishing 
+            </li>
+        <li> Pregunta 20
+            Las redes WAN permiten interconectar redes geográficamente separadas. Estas infraestructuras son utilizadas por empresas multinacionales y proveedores de Internet.
+            Una empresa conecta sus sedes de Lima, Bogotá y Santiago mediante enlaces de telecomunicaciones.
+            ¿Qué tipo de red está utilizando?
+            C) WAN 
+            </li>
+        <li> Pregunta 21
+            La actualización de software en endpoints es una práctica fundamental de ciberseguridad. Los parches corrigen vulnerabilidades explotables por atacantes.
+            Una empresa automatiza actualizaciones del sistema operativo y aplicaciones críticas.
+            ¿Cuál es el principal objetivo de esta práctica?
+            C) Corregir vulnerabilidades de seguridad 
+            </li>
+        <li>Pregunta 22
+            El protocolo DHCP asigna direcciones IP automáticamente dentro de una red. Sin embargo, un atacante podría instalar un servidor DHCP falso para redirigir tráfico.
+            El administrador desea evitar este tipo de ataques de capa 2.
+            ¿Qué tecnología de switch ayuda a prevenirlo?
+            A) DHCP Snooping 
+             </li>
+        <li> Pregunta 23
+            Las redes MAN cubren áreas metropolitanas y suelen interconectar múltiples LAN dentro de una ciudad.
+            Una universidad conecta distintos campus distribuidos en varios distritos urbanos.
+            ¿Qué tipo de red describe este escenario?
+            B) MAN 
+            </li>
+        <li> Pregunta 24
+            La confidencialidad es uno de los pilares fundamentales de la seguridad informática. Su objetivo es garantizar que solo usuarios autorizados accedan a la información.
+            Una empresa cifra archivos sensibles antes de almacenarlos en servidores corporativos.
+            ¿Qué principio de seguridad se está aplicando?
+            C) Confidencialidad 
+            </li>
+        <li> Pregunta 25
+            Los sistemas IDS permiten detectar actividades sospechosas dentro de una red. Analizan tráfico y eventos buscando patrones asociados a ataques.
+            El administrador desea monitorear intentos de intrusión sin bloquear automáticamente el tráfico.
+            ¿Qué solución debe implementar?
+            A) IDS 
+            </li>
+        <li> Pregunta 26
+            Las redes inalámbricas ad hoc permiten comunicación directa entre dispositivos sin necesidad de un punto de acceso central.
+            Dos laptops intercambian archivos directamente mediante Wi Fi sin utilizar router inalámbrico.
+            ¿Qué tipo de red inalámbrica se está utilizando?
+            B) Ad hoc 
+            </li>
+        <li> Pregunta 27
+            Los ataques DoS buscan afectar la disponibilidad de servicios y recursos de red. Un atacante genera grandes cantidades de tráfico para saturar dispositivos.
+            El servidor web de una empresa deja de responder debido a miles de solicitudes simultáneas.
+            ¿Qué tipo de ataque está ocurriendo?
+            C) DoS 
+            </li>
+        <li> Pregunta 28
+            El principio de mínimo privilegio indica que los usuarios deben poseer únicamente los permisos estrictamente necesarios.
+            Un empleado administrativo no tiene permisos para modificar configuraciones críticas del servidor.
+            ¿Qué principio de seguridad se está aplicando?
+            C) Mínimo privilegio 
+            </li>
+        <li> Pregunta 29
+            Las redes WLAN empresariales utilizan SSID para identificar redes inalámbricas disponibles.
+            Una empresa configura un nombre específico para que los empleados identifiquen la red corporativa.
+            ¿Qué representa el SSID?
+            B) Nombre lógico de la red Wi Fi 
+            </li>
+        <li>Pregunta 30
+            Los logs de seguridad permiten registrar eventos relevantes dentro de sistemas y redes. Estos registros son fundamentales en auditorías y análisis forense.
+            Un administrador revisa accesos fallidos repetitivos a un servidor corporativo.
+            ¿Qué recurso está utilizando?
+            A) Logs 
+             </li>
+        <li> Pregunta 31
+            Las redes inalámbricas pueden sufrir interferencias debido a dispositivos electrónicos cercanos. Esto afecta estabilidad y velocidad de conexión.
+            En una oficina, la señal Wi Fi disminuye cuando funcionan hornos microondas cercanos.
+            ¿Cuál es la causa más probable?
+            A) Interferencia electromagnética 
+            </li>
+        <li> Pregunta 32
+            Los switches modernos permiten deshabilitar puertos no utilizados como medida preventiva de seguridad.
+            Una empresa decide apagar físicamente todos los puertos libres del switch para evitar conexiones no autorizadas.
+            ¿Cuál es el principal objetivo?
+            C) Incrementar seguridad física y lógica 
+            </li>
+        <li>Pregunta 33
+            El cifrado de datos protege la información frente a accesos no autorizados. Incluso si los datos son interceptados, no pueden comprenderse sin la clave correcta.
+            Una organización cifra tráfico inalámbrico entre clientes y puntos de acceso.
+            ¿Qué objetivo principal se busca?
+            B) Confidencialidad 
+             </li>
+        <li>Pregunta 34
+            La autenticación y autorización son conceptos distintos dentro de seguridad informática. La autenticación verifica identidad y la autorización define permisos.
+            Un usuario inicia sesión correctamente pero no puede acceder al servidor financiero.
+            ¿Qué mecanismo está restringiendo el acceso?
+            A) Autorización 
+             </li>
+        <li> Pregunta 35
+            Los dispositivos IoT suelen conectarse mediante redes inalámbricas y representan nuevos desafíos de seguridad. Muchos equipos poseen credenciales débiles por defecto.
+            Una cámara IP fue comprometida debido al uso de contraseña predeterminada.
+            ¿Qué medida habría evitado este problema?
+            A) Cambiar credenciales predeterminadas 
+            </li>
+        <li>Pregunta 36
+            Los protocolos seguros reemplazan versiones inseguras utilizadas históricamente en administración remota.
+            Un administrador decide dejar de usar Telnet debido a que transmite credenciales en texto plano.
+            ¿Qué protocolo seguro debería utilizar?
+            B) SSH 
+             </li>
+        <li> Pregunta 37
+            Las amenazas internas representan riesgos importantes en organizaciones modernas. Un empleado con acceso autorizado puede filtrar información sensible.
+            La empresa implementa monitoreo y restricciones sobre copias de archivos confidenciales.
+            ¿Qué tipo de amenaza intenta mitigar?
+            A) Amenaza interna 
+            </li>
+        <li>Pregunta 38
+            Las redes mesh inalámbricas permiten que múltiples nodos se conecten dinámicamente entre sí. Esto mejora cobertura y tolerancia a fallos.
+            En un campus universitario varios puntos Wi Fi cooperan para extender cobertura inalámbrica.
+            ¿Qué topología inalámbrica se está utilizando?
+            C) Mesh 
+             </li>
+        <li>Pregunta 39
+            La integridad garantiza que los datos no sean alterados de manera no autorizada durante almacenamiento o transmisión.
+            Una empresa utiliza funciones hash para verificar que archivos descargados no hayan sido modificados.
+            ¿Qué principio de seguridad se está aplicando?
+            A) Integridad 
+             </li>
+        <li> Pregunta 40
+            Los atacantes pueden crear puntos de acceso falsos para engañar usuarios y capturar credenciales inalámbricas.
+            Un empleado se conecta accidentalmente a una red Wi Fi con nombre similar al de la empresa.
+            ¿Cómo se denomina este ataque?
+            A) Rogue Access Point 
+            </li>
+        <li>Pregunta 41
+            Las copias de seguridad son fundamentales para recuperación frente a incidentes de seguridad y ransomware.
+            Una empresa realiza backups automáticos diarios de sus servidores críticos.
+            ¿Cuál es el principal objetivo de esta práctica?
+            B) Garantizar recuperación de información 
+             </li>
+        <li> Pregunta 42
+            La disponibilidad es uno de los pilares de la triada CIA en seguridad informática. Los servicios deben mantenerse accesibles para usuarios autorizados.
+            Una empresa implementa redundancia eléctrica y enlaces alternativos para evitar interrupciones.
+            ¿Qué principio busca proteger?
+            B) Disponibilidad 
+            </li>
+        <li>Pregunta 43
+            Los dispositivos endpoint deben contar con políticas de bloqueo automático para evitar accesos no autorizados.
+            Una laptop corporativa se bloquea automáticamente tras varios minutos de inactividad.
+            ¿Qué medida de seguridad se está aplicando?
+            A) Control de sesión 
+             </li>
+        <li> Pregunta 44
+            Los certificados digitales son utilizados para autenticar servicios y establecer conexiones seguras.
+            Un usuario accede a una página HTTPS y verifica el candado de seguridad del navegador.
+            ¿Qué tecnología respalda esta autenticación?
+            A) Certificados digitales 
+            </li>
+        <li> Pregunta 45
+            Los ataques de sniffing buscan capturar tráfico que circula dentro de una red local. Si el tráfico no está cifrado, el atacante podría visualizar información sensible.
+            Un usuario accede a un sitio HTTP desde una red pública y sus credenciales son interceptadas.
+            ¿Qué medida habría evitado este problema?
+            A) Usar HTTPS 
+            </li>
+        <li> Pregunta 46
+            Las políticas de contraseñas robustas reducen la probabilidad de accesos no autorizados mediante fuerza bruta.
+            Una empresa exige contraseñas largas con números, símbolos y letras mayúsculas.
+            ¿Cuál es el objetivo principal de esta política?
+            B) Incrementar seguridad de autenticación 
+            </li>
+        <li> Pregunta 47
+            La segmentación de redes inalámbricas puede utilizar VLANs para separar tráfico corporativo y de invitados.
+            El administrador desea impedir que usuarios visitantes accedan a servidores internos.
+            ¿Qué técnica es la más apropiada?
+            A) Segmentación mediante VLAN 
+            </li>
+        <li> Pregunta 48
+            Los sistemas NAC (Network Access Control) verifican el estado de seguridad de dispositivos antes de permitir acceso a la red.
+            Una laptop sin antivirus actualizado es bloqueada automáticamente por la infraestructura.
+            ¿Qué tecnología realizó esta validación?
+            A) NAC 
+            </li>
+        <li>Pregunta 49
+            Las políticas de seguridad inalámbrica recomiendan deshabilitar WPS debido a vulnerabilidades conocidas.
+            Un administrador elimina WPS de todos los routers corporativos.
+            ¿Cuál es la razón principal?
+            B) Evitar vulnerabilidades de autenticación 
+             </li>
+        <li> Pregunta 50
+            La educación y concientización de usuarios es un componente esencial de ciberseguridad organizacional. Muchos incidentes ocurren por errores humanos y desconocimiento.
+            La empresa realiza simulaciones periódicas de correos fraudulentos para capacitar empleados.
+            ¿Qué estrategia está implementando la organización?
+            A) Awareness Training 
+            </li>
+    </ul>
+
+
+    <script>
+        const inputBuscador = document.getElementById('buscador');
+        const listaItems = document.querySelectorAll('#lista li');
+
+        // Función clave: Quita las tildes y diacríticos de cualquier texto
+        function quitarTildes(texto) {
+            return texto.normalize('NFD').replace(/[\u0300-\u036f]/g, "");
+        }
+
+        // Guardamos el texto original
+        listaItems.forEach(item => {
+            item.setAttribute('data-original', item.textContent);
+        });
+
+        inputBuscador.addEventListener('input', function() {
+            const textoBusqueda = this.value.trim();
+            // Limpiamos lo que el usuario escribió (sin tildes y en minúsculas)
+            const busquedaLimpia = quitarTildes(textoBusqueda).toLowerCase();
+
+            if (busquedaLimpia === '') {
+                listaItems.forEach(item => {
+                    item.innerHTML = item.getAttribute('data-original');
+                    item.classList.remove('oculto');
+                });
+                return; 
+            }
+
+            listaItems.forEach(item => {
+                const textoOriginal = item.getAttribute('data-original');
+                // Limpiamos el texto de la lista para poder compararlo en igualdad de condiciones
+                const textoLimpio = quitarTildes(textoOriginal).toLowerCase();
+                
+                // Buscamos en qué posición (índice) empieza la coincidencia
+                const indice = textoLimpio.indexOf(busquedaLimpia);
+
+                if (indice !== -1) {
+                    item.classList.remove('oculto');
+                    
+                    // En lugar de reemplazar con expresiones regulares, "cortamos" el texto original
+                    // usando las posiciones exactas. Así mantenemos las tildes y mayúsculas visuales.
+                    const textoAntes = textoOriginal.substring(0, indice);
+                    const textoCoincidencia = textoOriginal.substring(indice, indice + textoBusqueda.length);
+                    const textoDespues = textoOriginal.substring(indice + textoBusqueda.length);
+                    
+                    // Unimos los pedazos, envolviendo la coincidencia en <mark>
+                    item.innerHTML = textoAntes + '<mark>' + textoCoincidencia + '</mark>' + textoDespues;
+                } else {
+                    item.classList.add('oculto');
+                }
+            });
+        });
+    </script>
+</body>
+</html>
